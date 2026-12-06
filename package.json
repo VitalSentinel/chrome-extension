@@ -29,19 +29,19 @@
     "web-vitals": "6.2.3"
   },
   "devDependencies": {
-    "@playwright/test": "1.65.1",
+    "@playwright/test": "1.65.2",
     "@resvg/resvg-js": "^2.6.2",
     "@testing-library/preact": "3.2.6",
-    "@types/node": "26.6.6",
-    "@vitest/coverage-v8": "5.1.1",
-    "autoprefixer": "10.7.0",
+    "@types/node": "26.6.11",
+    "@vitest/coverage-v8": "5.1.2",
+    "autoprefixer": "10.7.1",
     "happy-dom": "21.0.4",
-    "oxlint": "1.95.0",
-    "postcss": "8.5.33",
-    "prettier": "3.10.1",
+    "oxlint": "1.96.0",
+    "postcss": "8.5.34",
+    "prettier": "3.10.2",
     "tailwindcss": "3.4.19",
     "typescript": "7.0.2",
-    "vitest": "5.1.1",
+    "vitest": "5.1.2",
     "wxt": "0.21.5"
   },
   "engines": {
