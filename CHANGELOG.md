@@ -12,6 +12,11 @@ project adheres to [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.ht
 - The README links to the live Chrome Web Store listing.
 - Updated dependencies.
 
+### Security
+
+- Updated vulnerable development dependencies, including Vite, ws, minimatch, and the
+  htmlparser2 / domutils chain used by WXT.
+
 ## [1.0.12] – 2026-11-24
 
 ### Changed
