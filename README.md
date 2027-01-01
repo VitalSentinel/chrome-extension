@@ -89,7 +89,7 @@ Offline mode turns off every request except those to the site itself. Full detai
 
 ## Install
 
-- Chrome Web Store: _link to follow after store approval_
+- Chrome Web Store: [VitalSentinel SEO Extension](https://chromewebstore.google.com/detail/pdabgaimfkpamjcbdeekmfmdbiedkiic)
 - Microsoft Edge Add-ons: _link to follow after store approval_
 
 ### Load unpacked from a build
