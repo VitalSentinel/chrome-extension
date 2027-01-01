@@ -9,6 +9,7 @@ project adheres to [Semantic Versioning 2.0.0](https://semver.org/spec/v2.0.0.ht
 
 ### Changed
 
+- The README links to the live Chrome Web Store listing.
 - Updated dependencies.
 
 ## [1.0.12] – 2026-11-24
